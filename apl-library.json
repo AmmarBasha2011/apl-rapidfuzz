@@ -1,0 +1,20 @@
+{
+  "name": "rapidfuzz",
+  "package": "rapidfuzz",
+  "version": "1.0.0",
+  "title": "مكتبة rapidfuzz — المطابقة الضبابية للغة APL",
+  "description": "المطابقة الضبابية. كلمات عربية للغة APL تلف حزمة rapidfuzz.",
+  "entry": "rapidfuzz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rapidfuzz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rapidfuzz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rapidfuzz"
+}
